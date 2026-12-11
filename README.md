@@ -46,5 +46,8 @@ Power BI dashboard includes:
 ## Dataset
 Brazilian Olist public e-commerce dataset.
 
+<img width="843" height="498" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/b23f0609-aa91-4e70-9590-f6b9d1972d65" />
+
+
 ## Author
 Basi Kavyasree
